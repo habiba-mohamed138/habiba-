@@ -6,7 +6,7 @@
 🤖 Interested in bridging technology with usability through **Robotics & AI projects**
 
 ## My Skills 
-- **Frontend Development:** HTML, CSS, JavaScript 
+- **Frontend Development:** HTML, CSS, JavaScript , React 
 - **UI/UX Design:** Responsive Interfaces, Accessibility, Figma 
-- **Programming:** Python, C++, MATLAB
+- **Programming:** Python, C++
 - **Graphic Design:** Photoshop, Illustrator
